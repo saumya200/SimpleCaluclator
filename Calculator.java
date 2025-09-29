@@ -8,7 +8,7 @@ public class Calculator {
         System.out.print("Enter first number:");
         double num1 = sc.nextDouble();
 
-        System.out.print("Enter operator(+, -, *, /):");
+        System.out.print("Enter operator(+, -, *, /, %, ^):");
         char operator = sc.next().charAt(0);
 
         System.out.print("Enter second number:");
@@ -37,6 +37,14 @@ public class Calculator {
                     System.out.println("Error! Divison by zero.");
                     return;
                 }
+                break;
+
+            case '%':
+                result = num1 % num2;
+                break;
+
+            case '^':
+                result = Math.pow(num1, num2);
                 break;
 
             default:
